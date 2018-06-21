@@ -5,7 +5,7 @@ Testes do Controller
 http://prntscr.com/jxe85r
 
 Get
-http://prntscr.com/jxe8bs
+![](http://prntscr.com/jxe8bs)
 
 Post
 http://prntscr.com/jxeak3
