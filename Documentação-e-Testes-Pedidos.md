@@ -16,3 +16,6 @@ http://prntscr.com/jxe9sw
 
 Validação de erros
 http://prntscr.com/jxec28
+
+Validação de Requerido Nome e Email
+http://prntscr.com/jxehwu
