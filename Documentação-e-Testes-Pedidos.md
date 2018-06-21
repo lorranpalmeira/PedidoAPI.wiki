@@ -13,7 +13,6 @@ http://prntscr.com/jxeak3
 Put
 http://prntscr.com/jxe9sw
 
-
 Validação de erros
 http://prntscr.com/jxec28
 
