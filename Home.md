@@ -8,7 +8,7 @@ Get
 http://prntscr.com/jxe8bs
 
 Post
-http://prntscr.com/jxe94o
+http://prntscr.com/jxeak3
 
 Put
 http://prntscr.com/jxe9sw
